@@ -37,9 +37,15 @@ export interface SiteContext {
 
 interface VisualSignature { hash: string; redRatio: number; yellowRatio: number; greenRatio: number; edgeRatio: number; luminance: number }
 
-const ENDPOINT = import.meta.env.VITE_VISION_API_URL || 'https://openrouter.ai/api/v1/chat/completions';
+const CONFIGURED_ENDPOINT = import.meta.env.VITE_VISION_API_URL?.trim();
+const ENDPOINT = CONFIGURED_ENDPOINT || 'https://openrouter.ai/api/v1/chat/completions';
 const MODEL = import.meta.env.VITE_VISION_MODEL || 'openrouter/free';
 const TIMEOUT_MS = 12_000;
+
+export const hasLiveVisionConfig = Boolean(
+  import.meta.env.VITE_VISION_API_KEY?.trim() ||
+  (import.meta.env.VITE_VISION_API_PROXY === 'true' && CONFIGURED_ENDPOINT)
+);
 
 const text = {
   ru: {
@@ -196,14 +202,19 @@ function validateInspection(value: unknown): Omit<InspectionResult, 'analyzedAt'
 export async function analyzeSiteMedia({ imageBase64, stage, lang, siteContext }: { imageBase64: string; stage: ConstructionStage; lang: Language; siteContext: SiteContext }): Promise<InspectionResult> {
   const signature = await imageSignature(imageBase64);
   const apiKey = import.meta.env.VITE_VISION_API_KEY?.trim();
-  if (!apiKey) return offlineInspection(stage, lang, siteContext, signature);
+  const usesProxy = import.meta.env.VITE_VISION_API_PROXY === 'true' && Boolean(CONFIGURED_ENDPOINT);
+  if (!apiKey && !usesProxy) return offlineInspection(stage, lang, siteContext, signature);
 
   const controller = new AbortController();
   const timeout = window.setTimeout(() => controller.abort(), TIMEOUT_MS);
   try {
     const response = await fetch(ENDPOINT, {
       method: 'POST', signal: controller.signal,
-      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${apiKey}`, 'HTTP-Referer': window.location.origin, 'X-Title': 'Qyzylorda BuildTech OS' },
+      headers: {
+        'Content-Type': 'application/json',
+        ...(apiKey && !usesProxy ? { Authorization: `Bearer ${apiKey}` } : {}),
+        ...(usesProxy ? {} : { 'HTTP-Referer': window.location.origin, 'X-Title': 'Qyzylorda BuildTech OS' })
+      },
       body: JSON.stringify({ model: MODEL, temperature: 0.15, messages: [
         { role: 'system', content: `You are a certified Kazakhstan Technical Supervision engineer (Технадзор РК). Examine only the supplied real image/frame for the selected construction stage and the supplied site telemetry. Screen against applicable СН РК / СП РК; do not invent a clause number. If the precise clause is uncertain, name the standard family and say verification is required. Distinguish visible evidence from inference. Do not claim features that cannot be seen. Return strictly valid JSON only, exactly matching: {"status":"BLOCKED|WARNING|APPROVED","confidence":0,"summary":"string in ${lang === 'ru' ? 'Russian' : 'Kazakh'}","findings":[{"id":"string","title":"string in ${lang === 'ru' ? 'Russian' : 'Kazakh'}","severity":"CRITICAL|HIGH|MEDIUM|PASS","category":"QUALITY_DEFECT|SNIP_DEVIATION|SAFETY_PPE|SCHEDULE_RISK","snipReference":"string","evidence":"specific visible evidence from this image; do not describe absent pixels as present","consequence":"string","requiredAction":"string","scheduleImpactDays":0}],"analyzedAt":"ISO-8601 timestamp","mode":"LIVE_AI"}. Use no more than 6 findings. BLOCKED for a verified critical danger only; WARNING for noncritical concerns or low confidence; APPROVED only if the image is clear and no actionable issue is visible. Confidence is integer 0–100. Schedule impacts are nonnegative integers. If view is insufficient, say so and return WARNING.` },
         { role: 'user', content: [

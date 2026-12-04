@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ChangeEvent, type DragEvent } from 'react';
 import { AlertTriangle, ArrowDownRight, ArrowUpRight, Camera, Check, CheckCircle2, CircleAlert, CloudUpload, FileImage, FileVideo2, LoaderCircle, LockKeyhole, Play, ScanLine, ShieldAlert, Upload, X } from 'lucide-react';
-import { analyzeSiteMedia, type ConstructionStage, type InspectionResult, type Language, type SiteContext, type ViolationFinding } from '../services/violationAnalyzer';
+import { analyzeSiteMedia, hasLiveVisionConfig, type ConstructionStage, type InspectionResult, type Language, type SiteContext, type ViolationFinding } from '../services/violationAnalyzer';
 import { translate, type TranslationKey } from '../i18n/translations';
 
 interface ViolationScannerProps {
@@ -133,7 +133,7 @@ export default function ViolationScanner({ lang, siteContext, stage, onStageChan
   return <section className="scanner-shell" id="scanner">
     <header className="scanner-heading">
       <div className="scanner-title-wrap"><div className="scanner-symbol"><ScanLine size={20} strokeWidth={1.7} /></div><div><h1>{t('scannerTitle')}</h1><p>{t('scannerSub')}</p></div></div>
-      <div className="ai-state"><span className="pulse-dot" />{import.meta.env.VITE_VISION_API_KEY ? t('liveAi') : t('offline')}</div>
+      <div className="ai-state"><span className="pulse-dot" />{hasLiveVisionConfig ? t('liveAi') : t('offline')}</div>
     </header>
     <div className="scanner-layout">
       <div className="scan-column">
@@ -184,6 +184,6 @@ export default function ViolationScanner({ lang, siteContext, stage, onStageChan
         </div>
       </aside>
     </div>
-    {!import.meta.env.VITE_VISION_API_KEY && <div className="offline-notice"><AlertTriangle size={14} /><span>{t('noApi')}</span></div>}
+    {!hasLiveVisionConfig && <div className="offline-notice"><AlertTriangle size={14} /><span>{t('noApi')}</span></div>}
   </section>;
 }
