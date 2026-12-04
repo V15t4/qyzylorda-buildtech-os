@@ -1,1 +1,112 @@
-aW1wb3J0IHsgdXNlU3RhdGUgfSBmcm9tICdyZWFjdCc7CmltcG9ydCB7IE5hdmJhciB9IGZyb20gJy4vY29tcG9uZW50cy9OYXZiYXInOwppbXBvcnQgeyBLcGlIZWFkZXIgfSBmcm9tICcuL2NvbXBvbmVudHMvS3BpSGVhZGVyJzsKaW1wb3J0IHsgTW9kdWxlV29ya3NwYWNlIH0gZnJvbSAnLi9jb21wb25lbnRzL01vZHVsZVdvcmtzcGFjZSc7CmltcG9ydCB7IFZlcmRpY3RQYW5lbCB9IGZyb20gJy4vY29tcG9uZW50cy9WZXJkaWN0UGFuZWwnOwppbXBvcnQgeyBLeXp5bG9yZGFNYXAgfSBmcm9tICcuL2NvbXBvbmVudHMvS3l6eWxvcmRhTWFwJzsKaW1wb3J0IHsgQWlBcmNoaXRlY3R1cmVNb2RhbCB9IGZyb20gJy4vY29tcG9uZW50cy9BaUFyY2hpdGVjdHVyZU1vZGFsJzsKaW1wb3J0IHsgdHJhbnNsYXRpb25zLCB0eXBlIFRyYW5zbGF0aW9uS2V5IH0gZnJvbSAnLi9pMThuL3RyYW5zbGF0aW9ucyc7CmltcG9ydCB7IEtZWllMT1JEQV9FTkdJTkVFUklOR19PQkpFQ1RTIH0gZnJvbSAnLi9kYXRhL2t5enlsb3JkYVNpdGVzJzsKaW1wb3J0IHsgcnVuQWlFbmdpbmVlcmluZ0F1ZGl0IH0gZnJvbSAnLi9zZXJ2aWNlcy9haUVuZ2luZWVyJzsKaW1wb3J0IHR5cGUgeyBFbmdpbmVlcmluZ09iamVjdCwgTGFuZywgTW9kdWxlSWQsIE1vZHVsZUlucHV0cywgTW9kdWxlVmVyZGljdCB9IGZyb20gJy4vdHlwZXMvZW5naW5lZXJpbmcnOwppbXBvcnQgeyBwcmludEluc3BlY3Rpb25BY3QgfSBmcm9tICcuL2xpYi9wcmludEFjdCc7CmltcG9ydCB0eXBlIHsgSW5zcGVjdGlvblJlcG9ydCB9IGZyb20gJy4vdHlwZXMvaW5zcGVjdGlvbic7Cgpjb25zdCBTVE9SQUdFX0tFWVMgPSB7IGxhbmc6ICdxYnQubGFuZy52MScsIG9iamVjdHM6ICdxYnQub2JqZWN0cy52MScgfSBhcyBjb25zdDsKCmNvbnN0IGxvYWRMYW5nID0gKCk6IExhbmcgPT4gewogIHRyeSB7CiAgICBjb25zdCBzdG9yZWQgPSB3aW5kb3cubG9jYWxTdG9yYWdlLmdldEl0ZW0oU1RPUkFHRV9LRVlTLmxhbmcpOwogICAgaWYgKHN0b3JlZCA9PT0gJ2t6JyB8fCBzdG9yZWQgPT09ICdydScpIHJldHVybiBzdG9yZWQ7CiAgfSBjYXRjaCB7fQogIHJldHVybiAna3onOwp9OwoKY29uc3QgbG9hZE9iamVjdHMgPSAoKTogRW5naW5lZXJpbmdPYmplY3RbXSA9PiB7CiAgdHJ5IHsKICAgIGNvbnN0IHN0b3JlZCA9IHdpbmRvdy5sb2NhbFN0b3JhZ2UuZ2V0SXRlbShTVE9SQUdFX0tFWVMub2JqZWN0cyk7CiAgICBpZiAoc3RvcmVkKSB7CiAgICAgIGNvbnN0IHBhcnNlZCA9IEpTT04ucGFyc2Uoc3RvcmVkKTsKICAgICAgaWYgKEFycmF5LmlzQXJyYXkocGFyc2VkKSAmJiBwYXJzZWQubGVuZ3RoID4gMCkgcmV0dXJuIHBhcnNlZDsKICAgIH0KICB9IGNhdGNoIHt9CiAgcmV0dXJuIEtZWllMT1JEQV9FTkdJTkVFUklOR19PQkpFQ1RTOwp9OwoKZXhwb3J0IGRlZmF1bHQgZnVuY3Rpb24gQXBwKCkgewogIGNvbnN0IFtsYW5nLCBzZXRMYW5nXSA9IHVzZVN0YXRlPExhbmc+KGxvYWRMYW5nKTsKICBjb25zdCBbb2JqZWN0cywgc2V0T2JqZWN0c10gPSB1c2VTdGF0ZTxFbmdpbmVlcmluZ09iamVjdFtdPihsb2FkT2JqZWN0cyk7CiAgY29uc3QgW2FjdGl2ZVRhYiwgc2V0QWN0aXZlVGFiXSA9IHVzZVN0YXRlPE1vZHVsZUlkPigncHJvZ3Jlc3MnKTsKICBjb25zdCBbc2VsZWN0ZWRPYmplY3QsIHNldFNlbGVjdGVkT2JqZWN0XSA9IHVzZVN0YXRlPEVuZ2luZWVyaW5nT2JqZWN0PigKICAgICgpID0+IG9iamVjdHMuZmluZCgobykgPT4gby5tb2R1bGUgPT09ICdwcm9ncmVzcycpIHx8IG9iamVjdHNbMF0KICApOwogIGNvbnN0IFtpbnB1dHMsIHNldElucHV0c10gPSB1c2VTdGF0ZTxNb2R1bGVJbnB1dHM+KHNlbGVjdGVkT2JqZWN0LmRlZmF1bHRJbnB1dHMpOwogIGNvbnN0IFt2ZXJkaWN0LCBzZXRWZXJkaWN0XSA9IHVzZVN0YXRlPE1vZHVsZVZlcmRpY3QgfCBudWxsPihzZWxlY3RlZE9iamVjdC5sYXN0VmVyZGljdCB8fCBudWxsKTsKICBjb25zdCBbaXNBbmFseXppbmcsIHNldElzQW5hbHl6aW5nXSA9IHVzZVN0YXRlKGZhbHNlKTsKICBjb25zdCBbaXNBaU1vZGFsT3Blbiwgc2V0SXNBaU1vZGFsT3Blbl0gPSB1c2VTdGF0ZShmYWxzZSk7CgogIGNvbnN0IHQgPSAoa2V5OiBUcmFuc2xhdGlvbktleSk6IHN0cmluZyA9PiB7CiAgICByZXR1cm4gdHJhbnNsYXRpb25zW2xhbmddW2tleSBhcyBhbnldIHx8IGtleTsKICB9OwoKICBjb25zdCBoYW5kbGVUYWJDaGFuZ2UgPSAodGFiOiBNb2R1bGVJZCkgPT4gewogICAgc2V0QWN0aXZlVGFiKHRhYik7CiAgICBjb25zdCBmb3VuZCA9IG9iamVjdHMuZmluZCgobykgPT4gby5tb2R1bGUgPT09IHRhYikgfHwgb2JqZWN0c1swXTsKICAgIHNldFNlbGVjdGVkT2JqZWN0KGZvdW5kKTsKICAgIHNldElucHV0cyhmb3VuZC5kZWZhdWx0SW5wdXRzKTsKICAgIHNldFZlcmRpY3QoZm91bmQubGFzdFZlcmRpY3QgfHwgbnVsbCk7CiAgfTsKCiAgY29uc3QgaGFuZGxlT2JqZWN0Q2hhbmdlID0gKG9iajogRW5naW5lZXJpbmdPYmplY3QpID0+IHsKICAgIHNldFNlbGVjdGVkT2JqZWN0KG9iaik7CiAgICBzZXRJbnB1dHMob2JqLmRlZmF1bHRJbnB1dHMpOwogICAgc2V0VmVyZGljdChvYmoubGFzdFZlcmRpY3QgfHwgbnVsbCk7CiAgfTsKCiAgY29uc3QgaGFuZGxlUnVuQXVkaXQgPSBhc3luYyAoKSA9PiB7CiAgICBzZXRJc0FuYWx5emluZyh0cnVlKTsKICAgIHRyeSB7CiAgICAgIGNvbnN0IHJlc3VsdCA9IGF3YWl0IHJ1bkFpRW5naW5lZXJpbmdBdWRpdChpbnB1dHMsIGxhbmcpOwogICAgICBzZXRWZXJkaWN0KHJlc3VsdCk7CiAgICAgIGNvbnN0IHVwZGF0ZWQgPSBvYmplY3RzLm1hcCgobykgPT4gKG8uaWQgPT09IHNlbGVjdGVkT2JqZWN0LmlkID8geyAuLi5vLCBsYXN0VmVyZGljdDogcmVzdWx0IH0gOiBvKSk7CiAgICAgIHNldE9iamVjdHModXBkYXRlZCk7CiAgICAgIHRyeSB7IHdpbmRvdy5sb2NhbFN0b3JhZ2Uuc2V0SXRlbShTVE9SQUdFX0tFWVMub2JqZWN0cywgSlNPTi5zdHJpbmdpZnkodXBkYXRlZCkpOyB9IGNhdGNoIHt9CiAgICB9IGNhdGNoIChlcnIpIHsKICAgICAgY29uc29sZS5lcnJvcihlcnIpOwogICAgfSBmaW5hbGx5IHsKICAgICAgc2V0SXNBbmFseXppbmcoZmFsc2UpOwogICAgfQogIH07CgogIGNvbnN0IGhhbmRsZVBpbk1hcCA9ICgpID0+IHsKICAgIGFsZXJ0KGxhbmcgPT09ICdreicgPyAnR0lTINC60LDRgNGC0LDRgdGL0L3QsCDQvtCx0YrQtdC60YIg0YHTmdGC0YLRliDQsdC10LrRltGC0ZbQu9C00ZYhJyA6ICfQntCx0YrQtdC60YIg0YPRgdC/0LXRiNC90L4g0LfQsNC60YDQtdC/0LvQtdC9INC90LAgR0lTINC60LDRgNGC0LUhJyk7CiAgfTsKCiAgY29uc3QgaGFuZGxlUHJpbnRBY3QgPSAoKSA9PiB7CiAgICBpZiAoIXZlcmRpY3QpIHJldHVybjsKICAgIGNvbnN0IG1vY2tSZXBvcnQ6IEluc3BlY3Rpb25SZXBvcnQgPSB7CiAgICAgIGlkOiBgRU5HLSR7c2VsZWN0ZWRPYmplY3QuaWQudG9VcHBlckNhc2UoKX0tJHtNYXRoLmZsb29yKDEwMDAgKyBNYXRoLnJhbmRvbSgpICogOTAwMCl9YCwKICAgICAgY2F0ZWdvcnk6ICdjb25zdHJ1Y3Rpb24nLAogICAgICBzZXZlcml0eTogJ2hpZ2gnLAogICAgICBzdGF0dXM6ICdvcGVuJywKICAgICAgY3JlYXRlZEF0OiBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCksCiAgICAgIGNvbmZpZGVuY2U6IDk4LjUsCiAgICAgIHRpdGxlOiBzZWxlY3RlZE9iamVjdC5uYW1lLAogICAgICBkZXNjcmlwdGlvbjogc2VsZWN0ZWRPYmplY3QuYWRkcmVzcywKICAgICAgcmVjb21tZW5kYXRpb246IHsKICAgICAgICBrejogJ9CY0L3QttC10L3QtdGA0LvRltC6INCw0YPQtNC40YIg0L3TmdGC0LjQttC10LvQtdGA0ZYg0LHQvtC50YvQvdGI0LAg0KHQndC40J8g0KDQmiDRgtCw0LvQsNC/0YLQsNGA0YvQvSDRgdCw0pvRgtCw0YMg0LbTmdC90LUg0LrTqdGA0YHQtdGC0ZbQu9Cz0LXQvSDQutC10LzRiNGW0LvRltC60YLQtdGA0LTRliDQttC+0Y4g0LzRltC90LTQtdGC0YLQtdC70LXQtNGWLicsCiAgICAgICAgcnU6ICfQn9C+INGA0LXQt9GD0LvRjNGC0LDRgtCw0Lwg0LjQvdC20LXQvdC10YDQvdC+0LPQviDQsNGD0LTQuNGC0LAg0L/RgNC10LTQv9C40YHQsNC90L4g0YHQvtCx0LvRjtC00LDRgtGMINGC0YDQtdCx0L7QstCw0L3QuNGPINCh0J3QuNCfINCg0Jog0Lgg0YPRgdGC0YDQsNC90LjRgtGMINGD0LrQsNC30LDQvdC90YvQtSDQvdC10LTQvtGH0LXRgtGLLicKICAgICAgfSwKICAgICAgYXV0aG9yaXR5OiB7IGt6OiAn0prSsdGA0YvQu9GL0YEg0LHQsNGB0pvQsNGA0LzQsNGB0YsnLCBydTogJ9Cj0L/RgNCw0LLQu9C10L3QuNC1INGB0YLRgNC+0LjRgtC10LvRjNGB0YLQstCwJyB9LAogICAgICB0YWdzOiBbJ0IyQicsICdUZWNoIEF1ZGl0JywgJ0t5enlsb3JkYSddLAogICAgICBsb2NhdGlvbjogewogICAgICAgIGxhdDogc2VsZWN0ZWRPYmplY3QubGF0LAogICAgICAgIGxuZzogc2VsZWN0ZWRPYmplY3QubG5nLAogICAgICAgIGFkZHJlc3M6IHNlbGVjdGVkT2JqZWN0LmFkZHJlc3MsCiAgICAgICAgZGlzdHJpY3Q6IHNlbGVjdGVkT2JqZWN0LmRpc3RyaWN0LAogICAgICB9CiAgICB9OwogICAgcHJpbnRJbnNwZWN0aW9uQWN0KG1vY2tSZXBvcnQsIGxhbmcsIHQpOwogIH07CgogIHJldHVybiAoCiAgICA8ZGl2IGNsYXNzTmFtZT0ibWluLWgtc2NyZWVuIGJnLXNsYXRlLTEwMCB0ZXh0LXNsYXRlLTkwMCBmbGV4IGZsZXgtY29sIGZvbnQtc2FucyI+CiAgICAgIDxOYXZiYXIKICAgICAgICBsYW5nPXtsYW5nfQogICAgICAgIG9uTGFuZ0NoYW5nZT17KGwpID0+IHsgc2V0TGFuZyhsKTsgdHJ5IHsgd2luZG93LmxvY2FsU3RvcmFnZS5zZXRJdGVtKFNUT1JBR0VfS0VZUy5sYW5nLCBsKTsgfSBjYXRjaCB7fSB9fQogICAgICAgIG9uT3BlbkFyY2hpdGVjdHVyZT17KCkgPT4gc2V0SXNBaU1vZGFsT3Blbih0cnVlKX0KICAgICAgICBvblByaW50QWN0PXtoYW5kbGVQcmludEFjdH0KICAgICAgICBvblBpbk1hcD17aGFuZGxlUGluTWFwfQogICAgICAgIGNhbkV4cG9ydD17Qm9vbGVhbih2ZXJkaWN0KX0KICAgICAgICB0PXt0fQogICAgICAvPgogICAgICA8bWFpbiBjbGFzc05hbWU9Im14LWF1dG8gdy1mdWxsIG1heC13LVsxNjAwcHhdIGZsZXgtMSBweC00IHB5LTYgc3BhY2UteS02Ij4KICAgICAgICA8S3BpSGVhZGVyIG9iamVjdHM9e29iamVjdHN9IGxhbmc9e2xhbmd9IHQ9e3R9IC8+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9ImdyaWQgZ3JpZC1jb2xzLTEgZ2FwLTYgbGc6Z3JpZC1jb2xzLTEyIj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJsZzpjb2wtc3Bhbi01Ij4KICAgICAgICAgICAgPE1vZHVsZVdvcmtzcGFjZQogICAgICAgICAgICAgIG9iamVjdHM9e29iamVjdHN9CiAgICAgICAgICAgICAgc2VsZWN0ZWRPYmplY3Q9e3NlbGVjdGVkT2JqZWN0fQogICAgICAgICAgICAgIGFjdGl2ZVRhYj17YWN0aXZlVGFifQogICAgICAgICAgICAgIGlucHV0cz17aW5wdXRzfQogICAgICAgICAgICAgIGlzQW5hbHl6aW5nPXtpc0FuYWx5emluZ30KICAgICAgICAgICAgICBsYW5nPXtsYW5nfQogICAgICAgICAgICAgIG9uVGFiQ2hhbmdlPXtoYW5kbGVUYWJDaGFuZ2V9CiAgICAgICAgICAgICAgb25PYmplY3RDaGFuZ2U9e2hhbmRsZU9iamVjdENoYW5nZX0KICAgICAgICAgICAgICBvbklucHV0c0NoYW5nZT17c2V0SW5wdXRzfQogICAgICAgICAgICAgIG9uUnVuQXVkaXQ9e2hhbmRsZVJ1bkF1ZGl0fQogICAgICAgICAgICAgIHQ9e3R9CiAgICAgICAgICAgIC8+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJsZzpjb2wtc3Bhbi03IHNwYWNlLXktNiI+CiAgICAgICAgICAgIDxWZXJkaWN0UGFuZWwKICAgICAgICAgICAgICBzZWxlY3RlZE9iamVjdD17c2VsZWN0ZWRPYmplY3R9CiAgICAgICAgICAgICAgdmVyZGljdD17dmVyZGljdH0KICAgICAgICAgICAgICBsYW5nPXtsYW5nfQogICAgICAgICAgICAgIG9uUHJpbnRBY3Q9e2hhbmRsZVByaW50QWN0fQogICAgICAgICAgICAgIG9uUGluTWFwPXtoYW5kbGVQaW5NYXB9CiAgICAgICAgICAgICAgdD17dH0KICAgICAgICAgICAgLz4KICAgICAgICAgICAgPEt5enlsb3JkYU1hcAogICAgICAgICAgICAgIG9iamVjdHM9e29iamVjdHN9CiAgICAgICAgICAgICAgc2VsZWN0ZWRPYmplY3Q9e3NlbGVjdGVkT2JqZWN0fQogICAgICAgICAgICAgIGFjdGl2ZVRhYj17YWN0aXZlVGFifQogICAgICAgICAgICAgIGxhbmc9e2xhbmd9CiAgICAgICAgICAgICAgb25TZWxlY3RPYmplY3Q9e2hhbmRsZU9iamVjdENoYW5nZX0KICAgICAgICAgICAgICB0PXt0fQogICAgICAgICAgICAvPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvbWFpbj4KICAgICAgPGZvb3RlciBjbGFzc05hbWU9Im10LWF1dG8gYm9yZGVyLXQgYm9yZGVyLXNsYXRlLTIwMCBiZy13aGl0ZSBweS02Ij4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibXgtYXV0byBtYXgtdy1bMTYwMHB4XSBweC00IHRleHQtY2VudGVyIHRleHQteHMgdGV4dC1zbGF0ZS01MDAgZm9udC1tZWRpdW0iPgogICAgICAgICAge3QoJ2Zvb3Rlci5idWlsdEZvcicpfSDCtyB7dCgnZm9vdGVyLmFpTm90aWNlJyl9IMK3IElOT0ZFU1QgUVlaWUxPUkRBIDIwMjYKICAgICAgICA8L2Rpdj4KICAgICAgPC9mb290ZXI+CiAgICAgIDxBaUFyY2hpdGVjdHVyZU1vZGFsIG9wZW49e2lzQWlNb2RhbE9wZW59IG9uQ2xvc2U9eygpID0+IHNldElzQWlNb2RhbE9wZW4oZmFsc2UpfSBsYW5nPXtsYW5nfSB0PXt0fSAvPgogICAgPC9kaXY+CiAgKTsKfQ==
+import { useEffect, useMemo, useState } from 'react';
+import { MapContainer, TileLayer, CircleMarker, Popup } from 'react-leaflet';
+import { Activity, ArrowRight, Bell, Building2, CheckCircle2, ChevronDown, CircleDot, Clock3, MapPin, ShieldCheck, TriangleAlert, Wind } from 'lucide-react';
+import type { CSSProperties } from 'react';
+import 'leaflet/dist/leaflet.css';
+import ViolationScanner from './components/ViolationScanner';
+import { translate } from './i18n/translations';
+import type { Language } from './services/violationAnalyzer';
+import type { ConstructionStage, InspectionResult, SiteContext } from './services/violationAnalyzer';
+
+const STORE_KEY = 'qyzylorda-buildtech-site-v1';
+type StageVerdicts = Partial<Record<ConstructionStage, InspectionResult['status']>>;
+interface StoredSite extends SiteContext { riskIndex: number; stageVerdicts: StageVerdicts; lastInspectionAt: string | null; }
+
+const initialSite: StoredSite = {
+  siteId: 'kzo-17', siteName: 'Сырдария · жилой квартал', scheduleVarianceDays: 0, ppeCompliance: 98, windSpeedMps: 8.4, openCriticalItems: 0,
+  telemetryUpdatedAt: new Date().toISOString(), riskIndex: 42, stageVerdicts: {}, lastInspectionAt: null
+};
+
+function loadSite(): StoredSite {
+  try { const saved = localStorage.getItem(STORE_KEY); return saved ? { ...initialSite, ...JSON.parse(saved) as Partial<StoredSite> } : initialSite; }
+  catch { return initialSite; }
+}
+
+function RiskMap({ lang, site, color }: { lang: Language; site: StoredSite; color: string }) {
+  const center: [number, number] = [44.8488, 65.4823];
+  return <div className="map-frame"><MapContainer center={center} zoom={14} scrollWheelZoom={false} zoomControl={false}>
+    <TileLayer attribution="&copy; OpenStreetMap contributors" url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
+    <CircleMarker center={center} radius={17} pathOptions={{ color, weight: 2, fillColor: color, fillOpacity: .25 }}><Popup>{lang === 'ru' ? 'Индекс риска' : 'Қауіп индексі'}: {site.riskIndex} / 100</Popup></CircleMarker>
+    <CircleMarker center={[44.8532,65.4894]} radius={6} pathOptions={{ color:'#74b7ff',weight:2,fillColor:'#74b7ff',fillOpacity:.7 }}><Popup>{lang === 'ru' ? 'Контрольная зона' : 'Бақылау аймағы'}</Popup></CircleMarker>
+    <CircleMarker center={[44.8414,65.4727]} radius={5} pathOptions={{ color:'#ffc96b',weight:1,fillColor:'#ffc96b',fillOpacity:.8 }}><Popup>{lang === 'ru' ? 'Логистика площадки' : 'Алаң логистикасы'}</Popup></CircleMarker>
+  </MapContainer><div className="map-coordinate mono"><MapPin size={12} />44.8488° N · 65.4823° E</div><div className="map-scale"><span>{lang === 'ru' ? 'НИЗКИЙ' : 'ТӨМЕН'}</span><i style={{ background: `linear-gradient(90deg,#b7f36c 0%,#ffc96b 55%,${color} 100%)` }} /><span>{lang === 'ru' ? 'ВЫСОКИЙ' : 'ЖОҒАРЫ'}</span></div></div>;
+}
+
+export default function App() {
+  const [lang, setLang] = useState<Language>(() => { try { return localStorage.getItem('qbt-lang') === 'ru' ? 'ru' : 'kz'; } catch { return 'kz'; } });
+  const [site, setSite] = useState<StoredSite>(loadSite);
+  const [activeStage, setActiveStage] = useState<ConstructionStage>('foundation');
+  const [toast, setToast] = useState(false);
+  const t = (key: Parameters<typeof translate>[1]) => translate(lang, key);
+  const currentTime = useMemo(() => new Intl.DateTimeFormat(lang === 'ru' ? 'ru-RU' : 'kk-KZ', { hour: '2-digit', minute: '2-digit' }).format(new Date()), [lang]);
+  const riskColor = site.riskIndex >= 70 ? '#ff6b64' : site.riskIndex >= 45 ? '#ffc96b' : '#b7f36c';
+
+  useEffect(() => { try { localStorage.setItem(STORE_KEY, JSON.stringify(site)); } catch { /* browser storage may be disabled */ } }, [site]);
+  useEffect(() => { try { localStorage.setItem('qbt-lang', lang); } catch { /* browser storage may be disabled */ } }, [lang]);
+  useEffect(() => { if (!toast) return; const timeout = window.setTimeout(() => setToast(false), 3200); return () => window.clearTimeout(timeout); }, [toast]);
+
+  const pushRisk = (stage: ConstructionStage, result: InspectionResult) => {
+    const impact = result.findings.reduce((sum, f) => sum + f.scheduleImpactDays, 0);
+    const severityLift = result.status === 'BLOCKED' ? 18 : result.status === 'WARNING' ? 8 : -4;
+    setSite(previous => ({
+      ...previous,
+      scheduleVarianceDays: Math.max(0, previous.scheduleVarianceDays + impact),
+      riskIndex: Math.max(0, Math.min(100, previous.riskIndex + severityLift + Math.min(12, Math.ceil(impact / 2)))),
+      openCriticalItems: Math.max(0, previous.openCriticalItems + (result.status === 'BLOCKED' ? 1 : result.status === 'APPROVED' && result.findings.every(f => f.severity === 'PASS') ? -1 : 0)),
+      stageVerdicts: { ...previous.stageVerdicts, [stage]: result.status }, lastInspectionAt: result.analyzedAt,
+      telemetryUpdatedAt: new Date().toISOString()
+    }));
+    setToast(true);
+  };
+
+  const stageList: Array<{ key: ConstructionStage; label: Parameters<typeof translate>[1] }> = [
+    { key: 'foundation', label: 'foundation' }, { key: 'masonry', label: 'masonry' }, { key: 'mep', label: 'mep' }, { key: 'safety', label: 'safetyStage' }
+  ];
+
+  return <div className="app-shell">
+    <header className="topbar">
+      <a className="brand" href="#top" aria-label="Qyzylorda BuildTech OS"><span className="brand-mark"><Building2 size={18} /></span><span><b>{t('brand')}</b><small>{t('workstation')}</small></span></a>
+      <div className="site-selector"><span className="site-selector-dot" /><span>{t('site')}</span><ChevronDown size={14} /></div>
+      <div className="topbar-right"><div className="connection"><i />{t('localState')}</div><div className="top-time mono"><Clock3 size={13} />{currentTime} · KZO</div><button className="bell-button" aria-label={lang === 'ru' ? 'Уведомления' : 'Хабарландырулар'}><Bell size={16} /><i /></button><div className="language-switch" aria-label={lang === 'ru' ? 'Язык интерфейса' : 'Интерфейс тілі'}><button className={lang === 'ru' ? 'language-active' : ''} onClick={() => setLang('ru')}>{t('langRu')}</button><button className={lang === 'kz' ? 'language-active' : ''} onClick={() => setLang('kz')}>{t('langKz')}</button></div></div>
+    </header>
+
+    <main id="top" className="workstation">
+      <div className="breadcrumb"><span>{t('brand')}</span><ArrowRight size={12} /><span>{lang === 'ru' ? 'ПРОИЗВОДСТВО' : 'ӨНДІРІС'}</span><ArrowRight size={12} /><strong>{lang === 'ru' ? 'ТЕХНИЧЕСКИЙ НАДЗОР' : 'ТЕХНИКАЛЫҚ ҚАДАҒАЛАУ'}</strong></div>
+      <section className="site-strip">
+        <div className="site-identity"><div className="site-icon"><Building2 size={20} /></div><div><h2>{t('site')}</h2><p><MapPin size={12} />{t('district')} <span className="site-code mono">KZO-17</span></p></div></div>
+        <div className="site-metrics">
+          <div className="site-metric"><span><Wind size={13} />{t('weather')}</span><strong className="mono">{site.windSpeedMps.toFixed(1)}<small> m/s</small></strong></div>
+          <div className="site-metric"><span><ShieldCheck size={13} />{t('ppe')}</span><strong className="mono">{site.ppeCompliance}<small>%</small></strong></div>
+          <div className="site-metric"><span><Activity size={13} />{t('schedule')}</span><strong className="mono metric-amber">+{site.scheduleVarianceDays}<small> {t('days')}</small></strong></div>
+        <div className="risk-index" style={{ '--risk-color': riskColor } as CSSProperties}><span>{t('risk')}</span><strong className="mono">{site.riskIndex}<small>/100</small></strong></div>
+        </div>
+      </section>
+
+      <div className="content-grid">
+        <div className="main-column">
+          <ViolationScanner lang={lang} siteContext={{ ...site, siteName: t('site') }} stage={activeStage} onStageChange={setActiveStage} onPushRisk={pushRisk} />
+          <section className="stage-ledger" aria-label={t('gate')}>
+            <div className="ledger-heading"><div><span className="micro-label">{t('gate')}</span><h2>{lang === 'ru' ? 'Состояние подписания' : 'Қол қою күйі'}</h2></div><span className="ledger-count mono">{Object.keys(site.stageVerdicts).length.toString().padStart(2,'0')} / 04</span></div>
+            <div className="stage-ledger-list">{stageList.map(item => {
+              const status = site.stageVerdicts[item.key];
+              return <button key={item.key} className={`ledger-stage ${status ? `ledger-${status.toLowerCase()}` : ''} ${activeStage === item.key ? 'ledger-selected' : ''}`} onClick={() => { setActiveStage(item.key); document.getElementById('scanner')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }}><span className="ledger-stage-icon">{status === 'APPROVED' ? <CheckCircle2 size={15} /> : status === 'BLOCKED' ? <TriangleAlert size={15} /> : <CircleDot size={15} />}</span><span className="ledger-stage-name">{t(item.label)}</span><span className="ledger-stage-state mono">{status === 'APPROVED' ? (lang === 'ru' ? 'ПРИНЯТ' : 'ҚАБЫЛДАНДЫ') : status === 'BLOCKED' ? (lang === 'ru' ? 'БЛОК' : 'БҰҒАТ') : status === 'WARNING' ? (lang === 'ru' ? 'ПРОВЕРКА' : 'ТЕКСЕРУ') : (lang === 'ru' ? 'ОЖИДАНИЕ' : 'КҮТУ')}</span><ArrowRight size={14} /></button>;
+            })}</div>
+          </section>
+        </div>
+        <aside className="map-column">
+          <section className="map-panel">
+            <div className="map-heading"><div><span className="micro-label">{t('mapTitle')}</span><h2>{t('site')}</h2></div><div className="map-risk-score mono" style={{ color: riskColor }}>{site.riskIndex}<small>/100</small></div></div>
+            <p className="map-subtitle">{t('mapSub')}</p>
+            <RiskMap lang={lang} site={site} color={riskColor} />
+            <div className="map-footer"><span><span className="map-legend-dot" style={{ background: riskColor }} />{lang === 'ru' ? 'Активная площадка' : 'Белсенді алаң'}</span><span className="mono"><Activity size={12} />{lang === 'ru' ? 'РИСК' : 'ҚАУІП'} {site.riskIndex}</span></div>
+          </section>
+          <section className="site-log-panel"><div className="site-log-heading"><span className="micro-label">{lang === 'ru' ? 'ПОСЛЕДНЕЕ СОБЫТИЕ' : 'СОҢҒЫ ОҚИҒА'}</span><span className="mono">{site.lastInspectionAt ? new Date(site.lastInspectionAt).toLocaleTimeString(lang === 'ru' ? 'ru-RU' : 'kk-KZ', { hour:'2-digit', minute:'2-digit' }) : '— — : — —'}</span></div>
+            <div className="log-state"><div className={`log-state-symbol ${site.lastInspectionAt ? `log-${site.stageVerdicts[activeStage]?.toLowerCase() ?? 'warning'}` : ''}`}>{site.lastInspectionAt ? <CheckCircle2 size={17} /> : <Clock3 size={17} />}</div><div><strong>{site.lastInspectionAt ? (lang === 'ru' ? 'Инспекция передана в журнал' : 'Тексеру журналға енгізілді') : (lang === 'ru' ? 'Ожидается первая инспекция' : 'Алғашқы тексеру күтілуде')}</strong><p>{site.lastInspectionAt ? `${t('schedule')} +${site.scheduleVarianceDays} ${t('days')} · ${lang === 'ru' ? 'индекс риска' : 'қауіп индексі'} ${site.riskIndex}` : t('siteTelemetry')}</p></div></div>
+          </section>
+        </aside>
+      </div>
+      <footer className="page-footer"><span>{t('footer')}</span><span><i />{t('localMode')} · <span className="mono">{site.siteId.toUpperCase()}</span></span></footer>
+    </main>
+    <div className={`toast ${toast ? 'toast-visible' : ''}`} role="status"><CheckCircle2 size={17} />{t('pushed')}</div>
+  </div>;
+}

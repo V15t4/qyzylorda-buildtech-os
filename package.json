@@ -1,1 +1,25 @@
-ewogICJuYW1lIjogInF5enlsb3JkYS1idWlsZHRlY2gtb3MiLAogICJwcml2YXRlIjogdHJ1ZSwKICAidmVyc2lvbiI6ICIxLjAuMCIsCiAgInR5cGUiOiAibW9kdWxlIiwKICAic2NyaXB0cyI6IHsKICAgICJkZXYiOiAidml0ZSIsCiAgICAiYnVpbGQiOiAidHNjIC1iICYmIHZpdGUgYnVpbGQiCiAgfSwKICAiZGVwZW5kZW5jaWVzIjogewogICAgImxlYWZsZXQiOiAiXjEuOS40IiwKICAgICJsdWNpZGUtcmVhY3QiOiAiXjAuNDY4LjAiLAogICAgInJlYWN0IjogIl4xOC4zLjEiLAogICAgInJlYWN0LWRvbSI6ICJeMTguMy4xIiwKICAgICJyZWFjdC1sZWFmbGV0IjogIl40LjIuMSIKICB9LAogICJkZXZEZXBlbmRlbmNpZXMiOiB7CiAgICAiQHR5cGVzL2xlYWZsZXQiOiAiXjEuOS4xNSIsCiAgICAiQHR5cGVzL3JlYWN0IjogIl4xOC4zLjEyIiwKICAgICJAdHlwZXMvcmVhY3QtZG9tIjogIl4xOC4zLjEiLAogICAgIkB2aXRlanMvcGx1Z2luLXJlYWN0IjogIl40LjMuNCIsCiAgICAiYXV0b3ByZWZpeGVyIjogIl4xMC40LjIwIiwKICAgICJwb3N0Y3NzIjogIl44LjQuNDkiLAogICAgInRhaWx3aW5kY3NzIjogIl4zLjQuMTYiLAogICAgInR5cGVzY3JpcHQiOiAiXjUuNi4zIiwKICAgICJ2aXRlIjogIl41LjQuMTEiCiAgfQp9
+{
+  "name": "qyzylorda-buildtech-os",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "tsc -b && vite build", "preview": "vite preview" },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.577.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-leaflet": "^4.2.1",
+    "vite": "^5.4.11"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.15",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.16",
+    "typescript": "^5.6.3"
+  }
+}

@@ -1,1 +1,18 @@
-IyBReXp5bG9yZGEgQnVpbGRUZWNoIE9TICjSmtKx0YDRi9C70YvRgSDQttOZ0L3QtSDQmNC90YTRgNCw0pvSsdGA0YvQu9GL0Lwg0JHQsNGB0pvQsNGA0YMg0JbSr9C50LXRgdGWKQoK8J+MkCAqKkxpdmUgRGVtbyoqOiBbaHR0cHM6Ly92MTV0NC5naXRodWIuaW8vcXl6eWxvcmRhLWJ1aWxkdGVjaC1vcy9dKGh0dHBzOi8vdjE1dDQuZ2l0aHViLmlvL3F5enlsb3JkYS1idWlsZHRlY2gtb3MvKQoKSU5PRkVTVCBRWVpZTE9SREEgMjAyNiBIYWNrYXRob24gR292VGVjaCAmIENvbnN0cnVjdGlvbiBCMkIgVGVjaG5pY2FsIFN1cGVydmlzaW9uIERhc2hib2FyZCBmb3IgS3l6eWxvcmRhLCBLYXpha2hzdGFuLgo=
+# Qyzylorda BuildTech OS
+
+A bilingual (Russian/Kazakh) construction oversight workstation built with Vite, React, TypeScript, Tailwind CSS, and Leaflet.
+
+## Run locally
+
+```bash
+npm ci
+npm run dev
+```
+
+## Vision API
+
+Copy `.env.example` to `.env.local` and add a compatible Vision API key. The current browser-only demo reads `VITE_VISION_API_KEY` in the client, so do not use a production secret here. Without a key, image signatures and the local demo-site telemetry feed the offline review path.
+
+## GitHub Pages
+
+Pushes to `main` run the Pages workflow and publish the static build. The deployment intentionally omits API credentials; live Vision calls require a server-side proxy in a production setup.
